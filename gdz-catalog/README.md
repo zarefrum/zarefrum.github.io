@@ -45,8 +45,12 @@ gdz-catalog/
 
 ### 1. Скачать проект
 
-* **Вариант без Git:** на странице репозитория нажми зелёную кнопку **Code → Download ZIP** и распакуй, например, в `C:\gdz-catalog`.
-* **Вариант с Git:** `git clone <ссылка на репозиторий> C:\gdz-catalog`
+Проект лежит в папке `gdz-catalog` репозитория <https://github.com/zarefrum/zarefrum.github.io>.
+
+1. На странице репозитория нажми зелёную кнопку **Code → Download ZIP**.
+2. Распакуй архив и **скопируй из него папку `gdz-catalog`** в `C:\gdz-catalog`.
+
+Дальше все пути указаны относительно `C:\gdz-catalog`.
 
 ### 2. Создать базу в pgAdmin
 
