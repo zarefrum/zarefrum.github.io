@@ -4,6 +4,8 @@
     <TargetFramework>net8.0</TargetFramework>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
+    <!-- Запуск на более новой версии .NET, если .NET 8 не установлен -->
+    <RollForward>Major</RollForward>
   </PropertyGroup>
 
   <ItemGroup>
