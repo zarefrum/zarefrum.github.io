@@ -32,5 +32,6 @@
 
 ## Файлы
 
+- [`solution.cs`](solution.cs): решение на C#
 - [`solution.py`](solution.py): решение на Python
 - [`solution.cpp`](solution.cpp): решение на C++ (`long long`, потому что `hi` бывает до ~2·10⁹ и в `int` не влезает)
